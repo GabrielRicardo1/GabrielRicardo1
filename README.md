@@ -40,5 +40,5 @@ Python, SQL e PostgreSQL, Django, Power BI, dbt, APIs REST, ETL e RPA. Também C
 - Técnico em Informática, Instituto Federal Catarinense (2022 a 2024)
 - Certificação CPA, ANBIMA (2026)
 - Storytelling, Dashboards e Técnicas de Apresentação para Cientistas de Dados, Data Science Academy (2026, 72 h)
-- Fundamentos de Data Science e IA, Data Science Academy
+- Formação em Data Science, Data Science Academy (em andamento), incluindo Fundamentos de Data Science e IA
 - Power Automate for Desktop, Microsoft (2025)
