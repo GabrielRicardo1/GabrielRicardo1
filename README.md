@@ -1,8 +1,8 @@
 ## Gabriel Couto Ricardo
 
-Dados e automação: pipelines, automações em Python e dashboards que ajudam a área de negócio a decidir. Hoje estudo mais a fundo machine learning e mercado financeiro.
+Analista de Customer Experience na EQI Investimentos, onde construo a plataforma interna que reúne os indicadores da área: integrações, pipelines e modelagem de dados em Python, Django e SQL. Antes, automatizei processos financeiros com RPA na BRF. Tenho a CPA da ANBIMA e estudo machine learning aplicado ao mercado financeiro.
 
-**[Portfólio com a história de cada projeto](https://gabrielricardo1.github.io/)**
+**[Portfólio com a história de cada projeto](https://gabrielricardo1.github.io/)** · [Currículo em PDF](https://gabrielricardo1.github.io/curriculo-gabriel-couto-ricardo.pdf)
 
 Balneário Camboriú, SC · [LinkedIn](https://www.linkedin.com/in/gabrielcoutoricardo/) · [gcoutoricardo@gmail.com](mailto:gcoutoricardo@gmail.com)
 
@@ -18,22 +18,27 @@ Balneário Camboriú, SC · [LinkedIn](https://www.linkedin.com/in/gabrielcoutor
 
 ### Experiência
 
-**EQI Investimentos** · Estágio em Data Analytics e Automação · abr/2026 até hoje
-Automações em Python e Playwright, integrações via API (Jira, Salesforce, Marketing Cloud), modelagem em PostgreSQL e dashboards de KPI em Power BI.
+**EQI Investimentos** · Analista de Customer Experience · ago/2026 até hoje
+Plataforma web interna de indicadores de Customer Experience: integrações e pipelines em Python, Django, SQL e APIs REST (Jira, Salesforce, Marketing Cloud e bancos corporativos) e modelagem dos dados por trás dos KPIs.
 
-**BRF** · Estágio em Automação RPA · ago/2025 a abr/2026
-Automação de processos financeiros com C#, SQL Server e SAP ECC/GRC. Cerca de 90% menos trabalho manual, 55 horas por mês economizadas.
+**EQI Investimentos** · Estágio em Data Analytics e Automação · mai/2026 a ago/2026
+Automações em Python e Playwright, dashboards executivos em Power BI e padronização de indicadores entre as áreas de Customer Experience.
+
+**BRF** · Estágio em Desenvolvimento RPA · ago/2025 a mai/2026
+Automação e integração de processos financeiros com C#, SQL Server, SAP ECC/GRC, VBScript e SAP Script. Mais de 55 horas de trabalho manual a menos por mês, com cerca de 90% das etapas automatizadas.
 
 **Navcom Logistics** · Assistente Operacional · mar/2025 a ago/2025
 Acompanhamento de operações de importação e exportação, onde começou o interesse por automação e dados.
 
 ### Ferramentas
 
-Python, SQL e PostgreSQL, Power BI, dbt, APIs REST, RPA. Também C#, SAP, Power Automate, Django e Flask, React e TypeScript.
+Python, SQL e PostgreSQL, Django, Power BI, dbt, APIs REST, ETL e RPA. Também C#, SAP, Power Automate, FastAPI, React e TypeScript.
 
-### Formação
+### Formação e certificações
 
 - Sistemas de Informação, Uniavan (2025 a 2029)
 - Técnico em Informática, Instituto Federal Catarinense (2022 a 2024)
+- Certificação CPA, ANBIMA (2026)
+- Storytelling, Dashboards e Técnicas de Apresentação para Cientistas de Dados, Data Science Academy (2026, 72 h)
 - Fundamentos de Data Science e IA, Data Science Academy
-- Power Automate for Desktop, Microsoft
+- Power Automate for Desktop, Microsoft (2025)
