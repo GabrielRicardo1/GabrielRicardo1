@@ -2,6 +2,8 @@
 
 Dados e automação: pipelines, automações em Python e dashboards que ajudam a área de negócio a decidir. Hoje estudo mais a fundo machine learning e mercado financeiro.
 
+**[Portfólio com a história de cada projeto](https://gabrielricardo1.github.io/)**
+
 Balneário Camboriú, SC · [LinkedIn](https://www.linkedin.com/in/gabrielcoutoricardo/) · [gcoutoricardo@gmail.com](mailto:gcoutoricardo@gmail.com)
 
 ### Projetos em destaque
