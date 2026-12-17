@@ -1,44 +1,59 @@
+<a href="https://gabrielricardo1.github.io/"><img src="https://gabrielricardo1.github.io/og.png" alt="Gabriel Couto Ricardo: construo o caminho do dado bruto até a decisão, e desconfio de todo número bonito." width="100%"></a>
+
 ## Gabriel Couto Ricardo
 
-Analista de Customer Experience na EQI Investimentos, onde construo a plataforma interna que reúne os indicadores da área: integrações, pipelines e modelagem de dados em Python, Django e SQL. Antes, automatizei processos financeiros com RPA na BRF. Tenho a CPA da ANBIMA e estudo machine learning aplicado ao mercado financeiro.
+Engenharia de dados, automação e mercado financeiro. Sou analista de Customer Experience na EQI Investimentos, onde construo a plataforma interna que reúne os indicadores da área: integrações, pipelines e modelagem de dados em Python, Django e SQL. Antes, automatizei processos financeiros com RPA na BRF. Nos projetos pessoais levo isso para o mercado financeiro, com dados públicos, testes de dados e machine learning.
 
-**[Portfólio com a história de cada projeto](https://gabrielricardo1.github.io/)** · [Currículo em PDF](https://gabrielricardo1.github.io/curriculo-gabriel-couto-ricardo.pdf)
+**[Portfólio](https://gabrielricardo1.github.io/)** · [Currículo em PDF](https://gabrielricardo1.github.io/curriculo-gabriel-couto-ricardo.pdf) · [LinkedIn](https://www.linkedin.com/in/gabrielcoutoricardo/) · [gcoutoricardo@gmail.com](mailto:gcoutoricardo@gmail.com) · Balneário Camboriú, SC
 
-Balneário Camboriú, SC · [LinkedIn](https://www.linkedin.com/in/gabrielcoutoricardo/) · [gcoutoricardo@gmail.com](mailto:gcoutoricardo@gmail.com)
+### Projetos principais
 
-### Projetos em destaque
+**[Lastro](https://github.com/GabrielRicardo1/lastro)**: plataforma de análise de investimentos com dados públicos da B3, CVM, Banco Central e Tesouro.\
+O pipeline busca os dados na fonte, organiza tudo em 60 modelos dbt e confere cada número com 99 testes antes de chegar às 10 telas do site, sobre 98 ativos. Tem ainda uma operação de assessoria simulada e um laboratório quant com backtest, VaR e fatores.\
+Python · PostgreSQL · dbt · FastAPI · React e TypeScript · Docker · GitHub Actions\
+[Site no ar](https://gabrielricardo1.github.io/lastro/) · [A história do projeto](https://gabrielricardo1.github.io/projetos/lastro/)
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [Lastro](https://github.com/GabrielRicardo1/lastro) | Plataforma de análise de investimentos para profissionais: dados públicos da B3, CVM, Banco Central e Tesouro, uma operação de assessoria simulada e um laboratório quant com backtest, VaR e fatores. [Ver o site](https://gabrielricardo1.github.io/lastro/) | Python, dbt, PostgreSQL, React, TypeScript, Docker |
-| [Olist: do pedido à bolsa](https://github.com/GabrielRicardo1/olist-storytelling) | Storytelling com dados sobre 97 mil pedidos de e-commerce e sobre o mesmo setor na bolsa, com machine learning e análise de risco. [Ver o site](https://gabrielricardo1.github.io/olist-storytelling/) | Python, pandas, scikit-learn, XGBoost, SHAP |
-| [Matemática e estatística para ciência de dados](https://github.com/GabrielRicardo1/Applied-Mathematics-and-Statistics-for-Data-Science-Machine-Learning-and-AI) | Exercícios do curso da Data Science Academy | Python, NumPy, Matplotlib |
-| [Controle de pneus](https://github.com/GabrielRicardo1/TrabalhoN2Algoritmos2) | Sistema em C para cadastro e rodízio de pneus de caminhões | C |
-| [sciencecar](https://github.com/GabrielRicardo1/sciencecar) | Carrinho LEGO SPIKE Prime controlado por Python, usado em oficinas para crianças | Python |
+**[Olist: do pedido à bolsa](https://github.com/GabrielRicardo1/olist-storytelling)**: storytelling com 97 mil pedidos de um e-commerce brasileiro e o mesmo setor visto pela bolsa.\
+Oito análises em sequência mostram o que sustentou o crescimento de 2,4x e por que pedidos atrasados derrubam a nota (47% recebem nota 1). A apresentação de 24 slides é gerada direto dos dados.\
+Python · pandas · scikit-learn · XGBoost · SHAP\
+[Site no ar](https://gabrielricardo1.github.io/olist-storytelling/) · [A história do projeto](https://gabrielricardo1.github.io/projetos/olist/)
+
+### Outros trabalhos
+
+| Projeto | O que é |
+|---|---|
+| [sciencecar](https://github.com/GabrielRicardo1/sciencecar) | Carrinho LEGO SPIKE Prime controlado em Python, usado em oficinas para ensinar programação e física a crianças |
+| [Tutorial: primeira aplicação web](https://github.com/GabrielRicardo1/Tutorial-Basico-Ajudando-a-Criar-Sua-Primeira-Aplica-o-Web) e [autenticação e CRUD](https://github.com/GabrielRicardo1/Introducao-Pratica-a-Autenticacao-e-CRUD-em-Aplicacoes-Web) | Tutoriais que escrevi para alunos do técnico em informática colocarem a primeira API no ar |
+| [Matemática e estatística para ciência de dados](https://github.com/GabrielRicardo1/Applied-Mathematics-and-Statistics-for-Data-Science-Machine-Learning-and-AI) | Exercícios do curso da Data Science Academy, em Python |
+| [Controle de pneus](https://github.com/GabrielRicardo1/TrabalhoN2Algoritmos2) e [labirinto](https://github.com/GabrielRicardo1/TrabalhoN1Algoritmos2) | Trabalhos de Algoritmos II em C, na faculdade |
 
 ### Experiência
 
-**EQI Investimentos** · Analista de Customer Experience · ago/2026 até hoje
-Plataforma web interna de indicadores de Customer Experience: integrações e pipelines em Python, Django, SQL e APIs REST (Jira, Salesforce, Marketing Cloud e bancos corporativos) e modelagem dos dados por trás dos KPIs.
+**EQI Investimentos** · Analista de Customer Experience · ago/2026 até hoje\
+Plataforma web interna que reúne os indicadores de Customer Experience: integrações e pipelines em Python, Django, SQL e APIs REST (Jira, Salesforce, Marketing Cloud e bancos corporativos) e a modelagem dos dados por trás dos KPIs.\
+Antes, de mai a ago/2026, estagiário de Data Analytics e Automação: automações em Python e Playwright e dashboards executivos em Power BI.
 
-**EQI Investimentos** · Estágio em Data Analytics e Automação · mai/2026 a ago/2026
-Automações em Python e Playwright, dashboards executivos em Power BI e padronização de indicadores entre as áreas de Customer Experience.
-
-**BRF** · Estágio em Desenvolvimento RPA · ago/2025 a mai/2026
+**BRF** · Estágio em Desenvolvimento RPA · ago/2025 a mai/2026\
 Automação e integração de processos financeiros com C#, SQL Server, SAP ECC/GRC, VBScript e SAP Script. Mais de 55 horas de trabalho manual a menos por mês, com cerca de 90% das etapas automatizadas.
 
-**Navcom Logistics** · Assistente Operacional · mar/2025 a ago/2025
-Acompanhamento de operações de importação e exportação, onde começou o interesse por automação e dados.
+**Navcom Logistics** · Assistente Operacional · mar/2025 a ago/2025\
+Acompanhamento de importação e exportação, onde começou o interesse por automação e dados.
 
 ### Ferramentas
 
-Python, SQL e PostgreSQL, Django, Power BI, dbt, APIs REST, ETL e RPA. Também C#, SAP, Power Automate, FastAPI, React e TypeScript.
+| Área | Ferramentas |
+|---|---|
+| Dados | Python, SQL, PostgreSQL, SQL Server, dbt, pandas, ETL |
+| BI e análise | Power BI, KPIs, análise exploratória, visualização de dados |
+| Automação | RPA, C#, Playwright, SAP ECC/GRC, Power Automate |
+| Desenvolvimento | Django, FastAPI, React, TypeScript, APIs REST, Docker, GitHub Actions |
+| ML e finanças | scikit-learn, XGBoost, SHAP, backtest, VaR |
 
 ### Formação e certificações
 
 - Sistemas de Informação, Uniavan (2025 a 2029)
 - Técnico em Informática, Instituto Federal Catarinense (2022 a 2024)
+- Formação em Data Science, Data Science Academy (em andamento)
 - Certificação CPA, ANBIMA (2026)
 - Storytelling, Dashboards e Técnicas de Apresentação para Cientistas de Dados, Data Science Academy (2026, 72 h)
-- Formação em Data Science, Data Science Academy (em andamento), incluindo Fundamentos de Data Science e IA
 - Power Automate for Desktop, Microsoft (2025)
