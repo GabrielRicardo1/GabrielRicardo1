@@ -24,7 +24,7 @@ Python · pandas · scikit-learn · XGBoost · SHAP\
 |---|---|
 | [sciencecar](https://github.com/GabrielRicardo1/sciencecar) | Carrinho LEGO SPIKE Prime controlado em Python, usado em oficinas para ensinar programação e física a crianças |
 | [Tutorial: primeira aplicação web](https://github.com/GabrielRicardo1/Tutorial-Basico-Ajudando-a-Criar-Sua-Primeira-Aplica-o-Web) e [autenticação e CRUD](https://github.com/GabrielRicardo1/Introducao-Pratica-a-Autenticacao-e-CRUD-em-Aplicacoes-Web) | Tutoriais que escrevi para alunos do técnico em informática colocarem a primeira API no ar |
-| [Matemática e estatística para ciência de dados](https://github.com/GabrielRicardo1/Applied-Mathematics-and-Statistics-for-Data-Science-Machine-Learning-and-AI) | Exercícios do curso da Data Science Academy, em Python |
+| [Matemática e estatística para ciência de dados](https://github.com/GabrielRicardo1/Applied-Mathematics-and-Statistics-for-Data-Science-Machine-Learning-and-AI) | Projetos do curso da Data Science Academy com a matemática em NumPy: recomendação de filmes com vetores, rede neural do zero aplicada a crédito e PCA na curva de juros do Tesouro ([página](https://gabrielricardo1.github.io/projetos/matematica-estatistica/)) |
 | [Controle de pneus](https://github.com/GabrielRicardo1/TrabalhoN2Algoritmos2) e [labirinto](https://github.com/GabrielRicardo1/TrabalhoN1Algoritmos2) | Trabalhos de Algoritmos II em C, na faculdade |
 
 ### Experiência
