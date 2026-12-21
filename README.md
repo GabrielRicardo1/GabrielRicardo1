@@ -25,6 +25,7 @@ Python · pandas · scikit-learn · XGBoost · SHAP\
 | [sciencecar](https://github.com/GabrielRicardo1/sciencecar) | Carrinho LEGO SPIKE Prime controlado em Python, usado em oficinas para ensinar programação e física a crianças |
 | [Tutorial: primeira aplicação web](https://github.com/GabrielRicardo1/Tutorial-Basico-Ajudando-a-Criar-Sua-Primeira-Aplica-o-Web) e [autenticação e CRUD](https://github.com/GabrielRicardo1/Introducao-Pratica-a-Autenticacao-e-CRUD-em-Aplicacoes-Web) | Tutoriais que escrevi para alunos do técnico em informática colocarem a primeira API no ar |
 | [Matemática e estatística para ciência de dados](https://github.com/GabrielRicardo1/Applied-Mathematics-and-Statistics-for-Data-Science-Machine-Learning-and-AI) | Projetos do curso da Data Science Academy com a matemática feita à mão: rede neural do zero aplicada a crédito, PCA na curva de juros do Tesouro, Transformer na volatilidade do BOVA11, a exposição de 81 ações ao dólar, a cauda do Ibovespa contra a normal e um teste A/B com poder e intervalo de confiança ([página](https://gabrielricardo1.github.io/projetos/matematica-estatistica/)) |
+| [Análise multivariada de dados](https://github.com/GabrielRicardo1/analise-multivariada) | Projetos do curso com cada resultado conferido e refeito em dados reais: MANOVA no BOVA11, PCA em sensores de fábrica, regressão multi-target com séries do Banco Central, o atalho que fazia um modelo de fraude em Ethereum acusar 1.204 contas legítimas e uma rede neural servida por API ([página](https://gabrielricardo1.github.io/projetos/analise-multivariada/)) |
 | [Controle de pneus](https://github.com/GabrielRicardo1/TrabalhoN2Algoritmos2) e [labirinto](https://github.com/GabrielRicardo1/TrabalhoN1Algoritmos2) | Trabalhos de Algoritmos II em C, na faculdade |
 
 ### Experiência
@@ -47,13 +48,12 @@ Acompanhamento de importação e exportação, onde começou o interesse por aut
 | BI e análise | Power BI, KPIs, análise exploratória, visualização de dados |
 | Automação | RPA, C#, Playwright, SAP ECC/GRC, Power Automate |
 | Desenvolvimento | Django, FastAPI, React, TypeScript, APIs REST, Docker, GitHub Actions |
-| ML e finanças | scikit-learn, XGBoost, SHAP, backtest, VaR |
+| ML e finanças | scikit-learn, XGBoost, statsmodels, Keras, SHAP, backtest, VaR |
 
 ### Formação e certificações
 
 - Sistemas de Informação, Uniavan (2025 a 2029)
 - Técnico em Informática, Instituto Federal Catarinense (2022 a 2024)
-- Formação em Data Science, Data Science Academy (em andamento)
+- Formação Cientista de Dados 4.0, Data Science Academy (560 h, em andamento): concluídos Matemática e Estatística Aplicada (84 h), Análise Multivariada de Dados (80 h) e Storytelling, Dashboards e Técnicas de Apresentação (72 h)
 - Certificação CPA, ANBIMA (2026)
-- Storytelling, Dashboards e Técnicas de Apresentação para Cientistas de Dados, Data Science Academy (2026, 72 h)
 - Power Automate for Desktop, Microsoft (2025)
