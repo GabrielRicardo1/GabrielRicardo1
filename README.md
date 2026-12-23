@@ -2,9 +2,9 @@
 
 ## Gabriel Couto Ricardo
 
-Engenharia de dados, automação e mercado financeiro. Sou analista de Customer Experience na EQI Investimentos, onde construo a plataforma interna que reúne os indicadores da área: integrações, pipelines e modelagem de dados em Python, Django e SQL. Antes, automatizei processos financeiros com RPA na BRF. Nos projetos pessoais levo isso para o mercado financeiro, com dados públicos, testes de dados e machine learning.
+Engenharia de dados, automação e mercado financeiro. Sou analista de Customer Experience na EQI Investimentos, onde construo a plataforma interna que reúne os indicadores da área: integrações, pipelines e modelagem de dados em Python, Django e SQL. Antes, automatizei processos financeiros com RPA na BRF. Nos projetos pessoais estudo o mercado financeiro: ações, juros, risco e opções, sempre com dados públicos e testes.
 
-**[Portfólio](https://gabrielricardo1.github.io/)** · [Currículo em PDF](https://gabrielricardo1.github.io/curriculo-gabriel-couto-ricardo.pdf) · [LinkedIn](https://www.linkedin.com/in/gabrielcoutoricardo/) · [gcoutoricardo@gmail.com](mailto:gcoutoricardo@gmail.com) · Balneário Camboriú, SC
+**[Portfólio](https://gabrielricardo1.github.io/)** · [Mercado financeiro](https://gabrielricardo1.github.io/mercado/) · [Currículo em PDF](https://gabrielricardo1.github.io/curriculo-gabriel-couto-ricardo.pdf) · [LinkedIn](https://www.linkedin.com/in/gabrielcoutoricardo/) · [gcoutoricardo@gmail.com](mailto:gcoutoricardo@gmail.com) · Balneário Camboriú, SC
 
 ### Projetos principais
 
@@ -12,6 +12,11 @@ Engenharia de dados, automação e mercado financeiro. Sou analista de Customer 
 O pipeline busca os dados na fonte, organiza tudo em 60 modelos dbt e confere cada número com 99 testes antes de chegar às 10 telas do site, sobre 98 ativos. Tem ainda uma operação de assessoria simulada e um laboratório quant com backtest, VaR e fatores.\
 Python · PostgreSQL · dbt · FastAPI · React e TypeScript · Docker · GitHub Actions\
 [Site no ar](https://gabrielricardo1.github.io/lastro/) · [A história do projeto](https://gabrielricardo1.github.io/projetos/lastro/)
+
+**[Trava](https://github.com/GabrielRicardo1/trava)**: bancada para estudar operações estruturadas com ações da B3.\
+Sete estruturas, com a perda máxima em primeiro lugar. O estudo refez 9.863 montagens de 3 meses: a venda coberta ganhou da ação em 68% das vezes e não rendeu mais por isso. Traz também dez casos sobre adequação ao perfil do investidor.\
+Python · NumPy · JavaScript · pytest · GitHub Actions\
+[Site no ar](https://gabrielricardo1.github.io/trava/) · [A história do projeto](https://gabrielricardo1.github.io/projetos/trava/)
 
 **[Olist: do pedido à bolsa](https://github.com/GabrielRicardo1/olist-storytelling)**: storytelling com 97 mil pedidos de um e-commerce brasileiro e o mesmo setor visto pela bolsa.\
 Oito análises em sequência mostram o que sustentou o crescimento de 2,4x e por que pedidos atrasados derrubam a nota (47% recebem nota 1). A apresentação de 24 slides é gerada direto dos dados.\
