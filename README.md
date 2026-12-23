@@ -2,7 +2,7 @@
 
 ## Gabriel Couto Ricardo
 
-Engenharia de dados, automação e mercado financeiro. Sou analista de Customer Experience na EQI Investimentos, onde construo a plataforma interna que reúne os indicadores da área: integrações, pipelines e modelagem de dados em Python, Django e SQL. Antes, automatizei processos financeiros com RPA na BRF. Nos projetos pessoais estudo o mercado financeiro: ações, juros, risco e opções, sempre com dados públicos e testes.
+Engenharia de dados, automação e mercado financeiro. Sou analista de Customer Experience na EQI Investimentos, onde construo a plataforma interna que reúne os indicadores da área: pipelines com carga diária, modelagem de dados e uma aplicação em Django e PostgreSQL na AWS. Antes, automatizei processos financeiros com RPA na MBRF. Nos projetos pessoais estudo o mercado financeiro: ações, juros, risco e opções, sempre com dados públicos e testes.
 
 **[Portfólio](https://gabrielricardo1.github.io/)** · [Mercado financeiro](https://gabrielricardo1.github.io/mercado/) · [Currículo em PDF](https://gabrielricardo1.github.io/curriculo-gabriel-couto-ricardo.pdf) · [LinkedIn](https://www.linkedin.com/in/gabrielcoutoricardo/) · [gcoutoricardo@gmail.com](mailto:gcoutoricardo@gmail.com) · Balneário Camboriú, SC
 
@@ -14,7 +14,7 @@ Python · PostgreSQL · dbt · FastAPI · React e TypeScript · Docker · GitHub
 [Site no ar](https://gabrielricardo1.github.io/lastro/) · [A história do projeto](https://gabrielricardo1.github.io/projetos/lastro/)
 
 **[Trava](https://github.com/GabrielRicardo1/trava)**: bancada para estudar operações estruturadas com ações da B3.\
-Sete estruturas, com a perda máxima em primeiro lugar. O estudo refez 9.863 montagens de 3 meses: a venda coberta ganhou da ação em 68% das vezes e não rendeu mais por isso. Traz também dez casos sobre adequação ao perfil do investidor.\
+Sete estruturas, com a perda máxima em primeiro lugar. O estudo refez 9.863 montagens de 3 meses: a venda coberta ganhou da ação em 67% das vezes e mesmo assim rendeu menos, com o modelo calibrado por 1,14 milhão de opções negociadas. Traz também dez casos sobre adequação ao perfil do investidor.\
 Python · NumPy · JavaScript · pytest · GitHub Actions\
 [Site no ar](https://gabrielricardo1.github.io/trava/) · [A história do projeto](https://gabrielricardo1.github.io/projetos/trava/)
 
@@ -36,10 +36,10 @@ Python · pandas · scikit-learn · XGBoost · SHAP\
 ### Experiência
 
 **EQI Investimentos** · Analista de Customer Experience · ago/2026 até hoje\
-Plataforma web interna que reúne os indicadores de Customer Experience: integrações e pipelines em Python, Django, SQL e APIs REST (Jira, Salesforce, Marketing Cloud e bancos corporativos) e a modelagem dos dados por trás dos KPIs.\
+CX Analytics, a plataforma web interna que reúne os indicadores de Customer Experience: pipelines em Python e SQL com carga diária (Jira, Salesforce, Marketing Cloud e bancos corporativos), a modelagem dos dados por trás dos KPIs e uma aplicação em Django e PostgreSQL na AWS, com deploy por Docker e GitHub Actions, login pelo Microsoft Entra ID e apresentações mensais geradas com python-pptx. Perto de 75 horas de trabalho manual a menos por mês, cerca de 15 para cada líder das 5 áreas atendidas.\
 Antes, de mai a ago/2026, estagiário de Data Analytics e Automação: automações em Python e Playwright e dashboards executivos em Power BI.
 
-**BRF** · Estágio em Desenvolvimento RPA · ago/2025 a mai/2026\
+**MBRF** · Estágio em Desenvolvimento RPA · ago/2025 a mai/2026\
 Automação e integração de processos financeiros com C#, SQL Server, SAP ECC/GRC, VBScript e SAP Script. Mais de 55 horas de trabalho manual a menos por mês, com cerca de 90% das etapas automatizadas.
 
 **Navcom Logistics** · Assistente Operacional · mar/2025 a ago/2025\
@@ -51,8 +51,8 @@ Acompanhamento de importação e exportação, onde começou o interesse por aut
 |---|---|
 | Dados | Python, SQL, PostgreSQL, SQL Server, dbt, pandas, ETL |
 | BI e análise | Power BI, KPIs, análise exploratória, visualização de dados |
-| Automação | RPA, C#, Playwright, SAP ECC/GRC, Power Automate |
-| Desenvolvimento | Django, FastAPI, React, TypeScript, APIs REST, Docker, GitHub Actions |
+| Automação | RPA, C#, Playwright, SAP ECC/GRC, Power Automate, python-pptx |
+| Desenvolvimento | Django, FastAPI, React, TypeScript, APIs REST, AWS, Docker, GitHub Actions |
 | ML e finanças | scikit-learn, XGBoost, statsmodels, Keras, SHAP, backtest, VaR |
 
 ### Formação e certificações
