@@ -1,4 +1,4 @@
-<a href="https://gabrielricardo1.github.io/"><img src="https://gabrielricardo1.github.io/og.png" alt="Gabriel Couto Ricardo: construo o caminho do dado bruto até a decisão, e desconfio de todo número bonito." width="100%"></a>
+<a href="https://gabrielricardo1.github.io/"><img src="https://gabrielricardo1.github.io/og.png" alt="Gabriel Couto Ricardo: engenharia de dados, automação e mercado financeiro." width="100%"></a>
 
 ## Gabriel Couto Ricardo
 
@@ -29,10 +29,11 @@ Python · pandas · scikit-learn · XGBoost · SHAP\
 |---|---|
 | [sciencecar](https://github.com/GabrielRicardo1/sciencecar) | Carrinho LEGO SPIKE Prime controlado em Python, usado em oficinas para ensinar programação e física a crianças |
 | [Tutorial: primeira aplicação web](https://github.com/GabrielRicardo1/tutorial-primeira-aplicacao-web) e [autenticação e CRUD](https://github.com/GabrielRicardo1/tutorial-autenticacao-crud) | Tutoriais que escrevi para alunos do técnico em informática colocarem a primeira API no ar |
-| [Matemática e estatística para ciência de dados](https://github.com/GabrielRicardo1/applied-math-statistics) | Projetos do curso da Data Science Academy com a matemática feita à mão: rede neural do zero aplicada a crédito, PCA na curva de juros do Tesouro, Transformer na volatilidade do BOVA11, a exposição de 81 ações ao dólar, a cauda do Ibovespa contra a normal e um teste A/B com poder e intervalo de confiança ([página](https://gabrielricardo1.github.io/projetos/matematica-estatistica/)) |
-| [Análise multivariada de dados](https://github.com/GabrielRicardo1/analise-multivariada) | Projetos do curso com cada resultado conferido e refeito em dados reais: MANOVA no BOVA11, PCA em sensores de fábrica, regressão multi-target com séries do Banco Central, o atalho que fazia um modelo de fraude em Ethereum acusar 1.204 contas legítimas e uma rede neural servida por API ([página](https://gabrielricardo1.github.io/projetos/analise-multivariada/)) |
+| [Matemática e estatística aplicada](https://github.com/GabrielRicardo1/applied-math-statistics) | Projetos do curso da Data Science Academy com a matemática feita à mão: rede neural do zero aplicada a crédito, PCA na curva de juros do Tesouro, Transformer na volatilidade do BOVA11, a exposição de 81 ações ao dólar, a cauda do Ibovespa contra a normal e um teste A/B com poder e intervalo de confiança ([página](https://gabrielricardo1.github.io/projetos/matematica-estatistica/)) |
+| [Análise multivariada de dados](https://github.com/GabrielRicardo1/analise-multivariada) | Projetos do curso, vários deles levados a dados de mercado, do Banco Central e de fábrica: MANOVA no BOVA11, PCA em sensores de fábrica, regressão multi-target com séries do Banco Central, o atalho que fazia um modelo de fraude em Ethereum acusar 1.204 contas legítimas e uma rede neural servida por API ([página](https://gabrielricardo1.github.io/projetos/analise-multivariada/)) |
 | [Data science na nuvem com SageMaker e Fabric](https://github.com/GabrielRicardo1/cloud-sagemaker-fabric) | Projetos do curso de cloud refeitos para rodar e ser testados sem conta na nuvem: orçamento de arquitetura com preços reais da AWS, busca de hiperparâmetros, feature store com Iceberg, pipeline medalhão e MLflow do Fabric ([página](https://gabrielricardo1.github.io/projetos/cloud-sagemaker-fabric/)) |
-| [Business analytics e machine learning](https://github.com/GabrielRicardo1/business-analytics-ml) | Projetos do curso com o material conferido: data warehouse de e-commerce no PostgreSQL, segmentação RFM com backtest de recompra, detecção de crises em EEG com decisão por gravação, prédios do Google e da Microsoft no DuckDB, teste A/B geográfico e um chatbot de suporte medido com perguntas reescritas ([página](https://gabrielricardo1.github.io/projetos/business-analytics-ml/)) |
+| [Business analytics e machine learning](https://github.com/GabrielRicardo1/business-analytics-ml) | Data warehouse de e-commerce no PostgreSQL, segmentação RFM com backtest de recompra, detecção de crises em EEG com decisão por gravação, prédios do Google e da Microsoft no DuckDB, teste A/B geográfico, demanda sazonal em SQL, um chatbot de suporte medido com perguntas reescritas e sentimento de notícias com FinBERT-PT-BR ([página](https://gabrielricardo1.github.io/projetos/business-analytics-ml/)) |
+| [Séries temporais e Spark](https://github.com/GabrielRicardo1/series-temporais-spark) | Séries temporais e real-time analytics: vendas mensais com Spark ML, testes estatísticos no Dow 30, consumo de energia da indústria de alimentos, anomalias de sensores em streaming, um cluster Spark de dois workers testado no CI e um pipeline do PostgreSQL ao Databricks, cada modelo comparado com a previsão ingênua ([página](https://gabrielricardo1.github.io/projetos/series-temporais-spark/)) |
 | [Controle de pneus](https://github.com/GabrielRicardo1/truck-tire-control-c) e [labirinto](https://github.com/GabrielRicardo1/terminal-maze-c) | Trabalhos de Algoritmos II em C, na faculdade |
 
 ### Experiência
@@ -51,7 +52,7 @@ Acompanhamento de importação e exportação, onde começou o interesse por aut
 
 | Área | Ferramentas |
 |---|---|
-| Dados | Python, SQL, PostgreSQL, SQL Server, dbt, pandas, ETL |
+| Dados | Python, SQL, PostgreSQL, SQL Server, dbt, pandas, PySpark, DuckDB, Delta e Iceberg |
 | BI e análise | Power BI, KPIs, análise exploratória, visualização de dados |
 | Automação | RPA, C#, Playwright, SAP ECC/GRC, Power Automate, python-pptx |
 | Desenvolvimento | Django, FastAPI, React, TypeScript, APIs REST, AWS, Docker, GitHub Actions |
@@ -61,6 +62,6 @@ Acompanhamento de importação e exportação, onde começou o interesse por aut
 
 - Sistemas de Informação, Uniavan (2025 a 2029)
 - Técnico em Informática, Instituto Federal Catarinense (2022 a 2024)
-- Formação Cientista de Dados 4.0, Data Science Academy (560 h, em andamento): concluídos Business Analytics e Machine Learning (144 h), Cloud Computing com SageMaker e Fabric (84 h), Matemática e Estatística Aplicada (84 h), Análise Multivariada de Dados (80 h) e Storytelling, Dashboards e Técnicas de Apresentação (72 h)
 - Certificação CPA, ANBIMA (2026)
 - Power Automate for Desktop, Microsoft (2025)
+- Formação Cientista de Dados 4.0, Data Science Academy (560 h, em andamento): concluídos Business Analytics e Machine Learning (144 h), Cloud Computing com SageMaker e Fabric (84 h), Matemática e Estatística Aplicada (84 h), Análise Multivariada de Dados (80 h) e Storytelling, Dashboards e Técnicas de Apresentação (72 h); os projetos do sexto, de séries temporais com Spark, já estão publicados
