@@ -4,7 +4,7 @@
 
 Engenharia de dados, automação e mercado financeiro. Sou analista de Customer Experience na EQI Investimentos, onde construo a plataforma interna que reúne os indicadores da área: pipelines com carga diária, modelagem de dados e uma aplicação em Django e PostgreSQL na AWS. Antes, automatizei processos financeiros com RPA na MBRF. Nos projetos pessoais estudo o mercado financeiro: ações, juros, risco e opções, sempre com dados públicos e testes.
 
-**[Portfólio](https://gabrielricardo1.github.io/)** · [Mercado financeiro](https://gabrielricardo1.github.io/mercado/) · [Currículo em PDF](https://gabrielricardo1.github.io/curriculo-gabriel-couto-ricardo.pdf) · [LinkedIn](https://www.linkedin.com/in/gabrielcoutoricardo/) · [gcoutoricardo@gmail.com](mailto:gcoutoricardo@gmail.com) · Balneário Camboriú, SC
+**[Portfólio](https://gabrielricardo1.github.io/)** · [Mercado financeiro](https://gabrielricardo1.github.io/mercado/) · [Currículo em PDF](https://gabrielricardo1.github.io/curriculo-gabriel-couto-ricardo.pdf) ([English](https://gabrielricardo1.github.io/resume-gabriel-couto-ricardo.pdf)) · [LinkedIn](https://www.linkedin.com/in/gabrielcoutoricardo/) · [gcoutoricardo@gmail.com](mailto:gcoutoricardo@gmail.com) · Balneário Camboriú, SC
 
 ### Projetos principais
 
