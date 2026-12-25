@@ -19,7 +19,7 @@ Python · NumPy · JavaScript · pytest · GitHub Actions\
 [Site no ar](https://gabrielricardo1.github.io/trava/) · [A história do projeto](https://gabrielricardo1.github.io/projetos/trava/)
 
 **[Olist: do pedido à bolsa](https://github.com/GabrielRicardo1/olist-storytelling)**: storytelling com 97 mil pedidos de um e-commerce brasileiro e o mesmo setor visto pela bolsa.\
-Oito análises em sequência mostram o que sustentou o crescimento de 2,4x e por que pedidos atrasados derrubam a nota (47% recebem nota 1). A apresentação de 24 slides é gerada direto dos dados.\
+Oito análises em sequência mostram o que sustentou o crescimento de 2,4x e por que pedidos atrasados derrubam a nota (54% recebem nota 1). A apresentação de 24 slides é gerada direto dos dados.\
 Python · pandas · scikit-learn · XGBoost · SHAP\
 [Site no ar](https://gabrielricardo1.github.io/olist-storytelling/) · [A história do projeto](https://gabrielricardo1.github.io/projetos/olist/)
 
