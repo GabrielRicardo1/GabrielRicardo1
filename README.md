@@ -9,7 +9,7 @@ Engenharia de dados, automação e mercado financeiro. Sou analista de Customer 
 ### Projetos principais
 
 **[Lastro](https://github.com/GabrielRicardo1/lastro)**: plataforma de análise de investimentos com dados públicos da B3, CVM, Banco Central e Tesouro.\
-O pipeline busca os dados na fonte, organiza tudo em 60 modelos dbt e confere cada número com 99 testes antes de chegar às 10 telas do site, sobre 98 ativos. Tem ainda uma operação de assessoria simulada e um laboratório quant com backtest, VaR e fatores.\
+O pipeline busca os dados na fonte, organiza tudo em 60 modelos dbt, com modelagem dimensional (fatos e dimensões), e confere os dados com 99 testes antes de chegar às 10 telas do site, sobre 98 ativos. Tem ainda uma operação de assessoria simulada e um laboratório quant com backtest, VaR e fatores.\
 Python · PostgreSQL · dbt · FastAPI · React e TypeScript · Docker · GitHub Actions\
 [Site no ar](https://gabrielricardo1.github.io/lastro/) · [A história do projeto](https://gabrielricardo1.github.io/projetos/lastro/)
 
