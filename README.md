@@ -52,7 +52,7 @@ Acompanhamento de importação e exportação, onde começou o interesse por aut
 
 | Área | Ferramentas |
 |---|---|
-| Dados | Python, SQL, PostgreSQL, SQL Server, dbt, pandas, PySpark, DuckDB, Delta e Iceberg |
+| Dados | Python, SQL, PostgreSQL, SQL Server, dbt, pandas, PySpark, Databricks, DuckDB, Delta e Iceberg |
 | BI e análise | Power BI, KPIs, análise exploratória, visualização de dados |
 | Automação | RPA, C#, Playwright, SAP ECC/GRC, Power Automate, python-pptx |
 | Desenvolvimento | Django, FastAPI, React, TypeScript, APIs REST, AWS, Docker, GitHub Actions |
@@ -64,4 +64,4 @@ Acompanhamento de importação e exportação, onde começou o interesse por aut
 - Técnico em Informática, Instituto Federal Catarinense (2022 a 2024)
 - Certificação CPA, ANBIMA (2026)
 - Power Automate for Desktop, Microsoft (2025)
-- Formação Cientista de Dados 4.0, Data Science Academy (560 h, em andamento): concluídos Business Analytics e Machine Learning (144 h), Cloud Computing com SageMaker e Fabric (84 h), Matemática e Estatística Aplicada (84 h), Análise Multivariada de Dados (80 h) e Storytelling, Dashboards e Técnicas de Apresentação (72 h); os projetos do sexto, de séries temporais com Spark, já estão publicados
+- Formação Cientista de Dados 4.0, Data Science Academy (560 h), com os seis cursos concluídos: Business Analytics e Machine Learning (144 h), Séries Temporais e Real-Time Analytics com Spark e Databricks (96 h), Cloud Computing com SageMaker e Fabric (84 h), Matemática e Estatística Aplicada (84 h), Análise Multivariada de Dados (80 h) e Storytelling, Dashboards e Técnicas de Apresentação (72 h)
