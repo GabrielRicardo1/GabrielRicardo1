@@ -39,7 +39,7 @@ Python · pandas · scikit-learn · XGBoost · SHAP\
 ### Experiência
 
 **EQI Investimentos** · Analista de Customer Experience · ago/2026 até hoje\
-CX Analytics, a plataforma web interna que reúne os indicadores de Customer Experience: pipelines em Python e SQL com carga diária (Jira, Salesforce, Marketing Cloud e bancos corporativos), a modelagem dos dados por trás dos KPIs e uma aplicação em Django e PostgreSQL na AWS, com deploy por Docker e GitHub Actions, login pelo Microsoft Entra ID e apresentações mensais geradas com python-pptx. Perto de 75 horas de trabalho manual a menos por mês, cerca de 15 para cada líder das 5 áreas atendidas.\
+CX Analytics, a plataforma web interna que reúne os indicadores de Customer Experience: pipelines em Python e SQL com carga diária (Jira, Salesforce, Marketing Cloud e bancos corporativos), a modelagem dos dados por trás dos KPIs e uma aplicação em Django e PostgreSQL na AWS, com deploy por Docker e GitHub Actions, login pelo Microsoft Entra ID e apresentações mensais geradas com python-pptx. Mais de 50 horas de trabalho manual a menos por mês para os líderes das 5 áreas atendidas.\
 Antes, de mai a ago/2026, estagiário de Data Analytics e Automação: automações em Python e Playwright e dashboards executivos em Power BI.
 
 **MBRF** · Estágio em Desenvolvimento RPA · ago/2025 a mai/2026\
